@@ -188,7 +188,7 @@ namespace dd4hep::sim {
   EDM4hepFileReader::EventReaderStatus
   EDM4hepFileReader::readParticles(int event_number, Vertices& vertices, std::vector<Particle*>& particles) {
     m_currEvent = event_number;
-    if (event_number >= m_reader.getEntries("events")) {
+    if (event_number >= static_cast<int>(m_reader.getEntries("events"))) {
       return EVENT_READER_EOF;
     }
     podio::Frame frame = m_reader.readFrame("events", event_number);
