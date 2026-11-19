@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "d775011b606cab3f67243a3d074d4c301b2f2f96",
-  "head": "5248237c50a73ada6d8c918c392d30973cf79f37",
+  "prev": "605b034c66cd46fa0c197c3de7151090f307fe25",
+  "head": "d1489c4f9eca2c128489aead888b98c674f318fd",
   "applied": [
     "doc",
     "nullPlacement",
@@ -19,10 +19,10 @@
     "warn2",
     "nullptr",
     "warn3",
-    "volmanUOMap"
+    "volmanUOMap",
+    "addlogvol"
   ],
   "unapplied": [
-    "addlogvol",
     "boostre",
     "childVec",
     "geohand"
