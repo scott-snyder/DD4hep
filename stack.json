@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "f67e27aa7b7174663a2b026beea48b70d168e1c7",
-  "head": "d698b1e9b3b00077a8c606f5d27332ac56fb3e48",
+  "prev": "ca1208d2893207779ac7ec2f356604035c739f25",
+  "head": "17d840f59a57528c8ce390950af8b9fc109a96b6",
   "applied": [
     "doc",
     "nullPlacement",
@@ -21,10 +21,10 @@
     "warn3",
     "volmanUOMap",
     "addlogvol",
-    "boostre"
+    "boostre",
+    "childVec"
   ],
   "unapplied": [
-    "childVec",
     "geohand"
   ],
   "hidden": [
@@ -93,7 +93,7 @@
       "oid": "d698b1e9b3b00077a8c606f5d27332ac56fb3e48"
     },
     "childVec": {
-      "oid": "0e8810b350c1637a6944d96dfc163e52d66a321c"
+      "oid": "17d840f59a57528c8ce390950af8b9fc109a96b6"
     },
     "geohand": {
       "oid": "a4b09ea147e176faa3efbfe75711ec4efa70478a"
